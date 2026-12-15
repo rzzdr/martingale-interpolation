@@ -1,0 +1,19 @@
+
+model=gbm d=10 seed=11 E=9 NTR=40000 NDU=2000x160 Q=21 z=3.04 simulation 3.2s (shared)
+IND per-strike         worst_width 5.606e-03 mean_width 5.219e-03 worst(U-L) 2.35e-03 max se_U 5.3e-04 se_L 5.5e-04  solves  168 evals    54.1M wall  105.9s
+COND-poly (4x paths)   worst_width 5.475e-03 mean_width 5.200e-03 worst(U-L) 2.31e-03 max se_U 5.1e-04 se_L 5.3e-04  solves    8 evals    54.1M wall  167.7s
+HOM scaling (4x paths) worst_width 6.356e-03 mean_width 5.491e-03 worst(U-L) 2.90e-03 max se_U 5.5e-04 se_L 5.9e-04  solves    8 evals    54.1M wall   66.8s
+  (COND-NN training 32s)
+COND-NN (4x paths)     worst_width 5.796e-03 mean_width 5.373e-03 worst(U-L) 3.33e-03 max se_U 4.1e-04 se_L 4.1e-04  solves    8 evals    54.1M wall   66.8s
+VAL h=0.1 n=5          worst_width 6.647e-03 mean_width 5.709e-03 worst(U-L) 3.54e-03 max se_U 5.2e-04 se_L 5.5e-04  solves   40 evals    12.9M wall   10.6s
+DI-lin h=0.1 n=5       worst_width 5.562e-03 mean_width 5.197e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   40 evals    12.9M wall   10.6s
+DI-sgn h=0.1 n=5       worst_width 5.616e-03 mean_width 5.234e-03 worst(U-L) 2.39e-03 max se_U 5.3e-04 se_L 5.4e-04  solves   40 evals    12.9M wall   10.6s
+DI-HK h=0.1 n=5        worst_width 5.562e-03 mean_width 5.184e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   40 evals    12.9M wall   15.4s
+DI-HK8 h=0.1 n=5       worst_width 5.562e-03 mean_width 5.176e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   40 evals    12.9M wall   10.7s
+VAL h=0.05 n=7         worst_width 5.610e-03 mean_width 5.314e-03 worst(U-L) 2.40e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   56 evals    18.0M wall   13.9s
+DI-lin h=0.05 n=7      worst_width 5.562e-03 mean_width 5.197e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   56 evals    18.0M wall   13.9s
+DI-sgn h=0.05 n=7      worst_width 5.562e-03 mean_width 5.199e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   56 evals    18.0M wall   13.9s
+DI-HK h=0.05 n=7       worst_width 5.562e-03 mean_width 5.198e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   56 evals    18.0M wall   18.7s
+DI-HK8 h=0.05 n=7      worst_width 5.562e-03 mean_width 5.196e-03 worst(U-L) 2.34e-03 max se_U 5.2e-04 se_L 5.4e-04  solves   56 evals    18.0M wall   14.0s
+cross-method consistency: intersection of all brackets non-empty at every strike: True  (max over K of [max lower - min upper] = -4.58e-03)
+total 445s

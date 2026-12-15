@@ -1,0 +1,14 @@
+CRR lattice: E=12 exercise dates, 20 sub-steps each, node log-spacing 0.0194
+  h=0.10000 int=1.072e-04 chord=1.749e-03 dlin=6.589e-04 dhk=1.252e-04
+  h=0.05000 int=2.430e-05 chord=6.020e-04 dlin=2.118e-04 dhk=2.062e-05
+  h=0.02500 int=1.344e-05 chord=2.771e-04 dlin=5.773e-05 dhk=6.643e-06
+  h=0.01250 int=4.766e-07 chord=1.017e-04 dlin=1.003e-05 dhk=2.334e-06
+  h=0.00625 int=2.352e-07 chord=4.774e-05 dlin=2.606e-06 dhk=4.134e-07
+  h=0.00313 int=2.482e-08 chord=2.523e-05 dlin=1.098e-06 dhk=3.001e-08
+  h=0.00156 int=2.948e-08 chord=1.166e-05 dlin=4.104e-07 dhk=6.298e-09
+  slope 0.1000->0.0500: int=2.14 chord=1.54 dlin=1.64 dhk=2.60
+  slope 0.0500->0.0250: int=0.85 chord=1.12 dlin=1.88 dhk=1.63
+  slope 0.0250->0.0125: int=4.82 chord=1.45 dlin=2.52 dhk=1.51
+  slope 0.0125->0.0063: int=1.02 chord=1.09 dlin=1.94 dhk=2.50
+  slope 0.0063->0.0031: int=3.24 chord=0.92 dlin=1.25 dhk=3.78
+  slope 0.0031->0.0016: int=-0.25 chord=1.11 dlin=1.42 dhk=2.25

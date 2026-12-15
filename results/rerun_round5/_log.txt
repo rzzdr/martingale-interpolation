@@ -1,0 +1,29 @@
+### 2026-12-15T14:13:14+05:30 start e8_sign_sprt_cost_G2401: uv run --no-project --with numpy python exp_sign.py sprt_cost 2401 200000
+### 2026-12-15T14:22:29+05:30 end e8_sign_sprt_cost_G2401 rc=0 wall=555s
+### 2026-12-15T14:22:29+05:30 start e12_sign_noise_cev: uv run --no-project --with numpy python exp_sign_noise.py cev 2401 100000
+### 2026-12-15T14:26:54+05:30 end e12_sign_noise_cev rc=0 wall=265s
+### 2026-12-15T14:26:54+05:30 start e6_digital: uv run --no-project --with numpy python exp_adv.py digital
+### 2026-12-15T14:28:21+05:30 end e6_digital rc=0 wall=87s
+### 2026-12-15T14:28:21+05:30 start e6_atoms: uv run --no-project --with numpy python exp_adv.py atoms
+### 2026-12-15T14:34:52+05:30 end e6_atoms rc=0 wall=391s
+### 2026-12-15T14:34:52+05:30 start e4_unif_G2401: uv run --no-project --with numpy python exp_models.py unif 2401 100000
+### 2026-12-15T14:38:28+05:30 end e4_unif_G2401 rc=0 wall=216s
+### 2026-12-15T14:38:28+05:30 start e10_primal_lattice_gbm: uv run --no-project --with numpy python exp_primal_lattice.py 2401,4801,9601,19201,38401,76801
+### 2026-12-15T14:45:27+05:30 end e10_primal_lattice_gbm rc=0 wall=419s
+### 2026-12-15T14:45:27+05:30 start e9_md_gbm_d2: uv run --no-project --with numpy --with torch python exp_md.py gbm 2 11 full --nn
+### 2026-12-15T14:53:25+05:30 end e9_md_gbm_d2 rc=0 wall=478s
+### 2026-12-15T14:53:25+05:30 start e9_md_gbm_d3: uv run --no-project --with numpy --with torch python exp_md.py gbm 3 11 full --nn
+### 2026-12-15T15:00:01+05:30 end e9_md_gbm_d3 rc=0 wall=396s
+### 2026-12-15T15:00:01+05:30 start e9_md_gbm_d5: uv run --no-project --with numpy --with torch python exp_md.py gbm 5 11 full --nn
+### 2026-12-15T15:05:59+05:30 end e9_md_gbm_d5 rc=0 wall=358s
+### 2026-12-15T15:05:59+05:30 start e9_md_gbm_d10: uv run --no-project --with numpy --with torch python exp_md.py gbm 10 11 full --nn
+### 2026-12-15T15:11:41+05:30 end e9_md_gbm_d10 rc=0 wall=342s
+### 2026-12-15T15:11:41+05:30 start e9_md_eou_d2: uv run --no-project --with numpy --with torch python exp_md.py eou 2 11 full --nn
+### 2026-12-15T15:15:42+05:30 end e9_md_eou_d2 rc=0 wall=241s
+### 2026-12-15T15:15:42+05:30 start e9_md_eou_d3: uv run --no-project --with numpy --with torch python exp_md.py eou 3 11 full --nn
+### 2026-12-15T15:20:07+05:30 end e9_md_eou_d3 rc=0 wall=265s
+### 2026-12-15T15:20:07+05:30 start e9_md_eou_d5: uv run --no-project --with numpy --with torch python exp_md.py eou 5 11 full --nn
+### 2026-12-15T15:25:16+05:30 end e9_md_eou_d5 rc=0 wall=309s
+### 2026-12-15T15:25:16+05:30 start e9_md_eou_d10: uv run --no-project --with numpy --with torch python exp_md.py eou 10 11 full --nn
+### 2026-12-15T15:31:10+05:30 end e9_md_eou_d10 rc=0 wall=354s
+### all done

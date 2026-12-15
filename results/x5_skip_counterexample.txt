@@ -1,0 +1,4 @@
+skip on realised S_u             mean=+0.3994  se=0.0003
+predictable inclusion (w=0.5)    mean=+0.0006  se=0.0003
+independent coin p=0.3 + IPW     mean=+0.0004  se=0.0010
+theory (skip case): 1/sqrt(2 pi) = 0.3989422804014327

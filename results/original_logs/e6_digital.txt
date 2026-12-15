@@ -1,0 +1,8 @@
+digital payoff 1{S<K}, GBM chain G=2401, worst over targets in [0.9,1.1]
+  h=0.10000 int=0.000e+00 chord=0.000e+00 dlin=1.862e-02 dhk=2.683e-04
+  h=0.05000 int=0.000e+00 chord=0.000e+00 dlin=9.465e-03 dhk=1.758e-05
+  h=0.02500 int=0.000e+00 chord=0.000e+00 dlin=5.020e-03 dhk=9.767e-06
+  h=0.01250 int=0.000e+00 chord=0.000e+00 dlin=2.691e-03 dhk=1.271e-05
+  slope 0.1000->0.0500: int=n/a chord=n/a dlin=0.98 dhk=3.93
+  slope 0.0500->0.0250: int=n/a chord=n/a dlin=0.92 dhk=0.85
+  slope 0.0250->0.0125: int=n/a chord=n/a dlin=0.90 dhk=-0.38

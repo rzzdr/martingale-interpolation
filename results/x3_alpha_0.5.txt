@@ -1,0 +1,34 @@
+# model=bach K0=1.0 thetas=[np.float64(0.25), np.float64(0.5), np.float64(0.75)]
+# delta_0(K0) = 1.466189e-01   (t=0 term vanishes when sup|N| < delta_0)
+h=0.2        lin    worst=1.266162e-03 mean=9.480833e-04 min=7.210174e-04  t0ok=True
+h=0.2        neg    worst=2.191076e-03 mean=1.642170e-03 min=1.300463e-03  t0ok=True
+h=0.2        sgn    worst=1.851035e-03 mean=1.371833e-03 min=1.052163e-03  t0ok=True
+h=0.1        lin    worst=2.222830e-04 mean=1.667672e-04 min=1.303562e-04  t0ok=True
+h=0.1        neg    worst=4.850253e-04 mean=3.739222e-04 min=2.781903e-04  t0ok=True
+h=0.1        sgn    worst=3.261339e-04 mean=2.491595e-04 min=1.780854e-04  t0ok=True
+h=0.05       lin    worst=3.652379e-05 mean=2.757928e-05 min=2.224557e-05  t0ok=True
+h=0.05       neg    worst=9.376966e-05 mean=7.232344e-05 min=5.671712e-05  t0ok=True
+h=0.05       sgn    worst=4.784284e-05 mean=3.668400e-05 min=2.802774e-05  t0ok=True
+h=0.025      lin    worst=6.024411e-06 mean=4.577327e-06 min=3.775556e-06  t0ok=True
+h=0.025      neg    worst=1.701986e-05 mean=1.309543e-05 min=1.066217e-05  t0ok=True
+h=0.025      sgn    worst=6.458775e-06 mean=4.952756e-06 min=3.972306e-06  t0ok=True
+h=0.0125     lin    worst=1.012337e-06 mean=7.723137e-07 min=6.454406e-07  t0ok=True
+h=0.0125     neg    worst=3.001376e-06 mean=2.305196e-06 min=1.914997e-06  t0ok=True
+h=0.0125     sgn    worst=8.380581e-07 mean=6.427690e-07 min=5.301049e-07  t0ok=True
+h=0.00625    lin    worst=1.728884e-07 mean=1.321961e-07 min=1.112549e-07  t0ok=True
+h=0.00625    neg    worst=5.231302e-07 mean=4.013710e-07 min=3.368259e-07  t0ok=True
+h=0.00625    sgn    worst=1.068259e-07 mean=8.186920e-08 min=6.851062e-08  t0ok=True
+h=0.003125   lin    worst=2.986201e-08 mean=2.285983e-08 min=1.930712e-08  t0ok=True
+h=0.003125   neg    worst=9.093161e-08 mean=6.972764e-08 min=5.880889e-08  t0ok=True
+h=0.003125   sgn    worst=1.354597e-08 mean=1.036233e-08 min=8.656381e-09  t0ok=True
+h=0.0015625  lin    worst=5.196602e-09 mean=3.980331e-09 min=3.367722e-09  t0ok=True
+h=0.0015625  neg    worst=1.582606e-08 mean=1.213203e-08 min=1.025763e-08  t0ok=True
+h=0.0015625  sgn    worst=1.688427e-09 mean=1.291323e-09 min=1.089273e-09  t0ok=True
+
+# log2 slopes of worst-case and mean gap (consecutive h halvings)
+lin    worst:  2.51  2.61  2.60  2.57  2.55  2.53  2.52
+lin    mean :  2.51  2.60  2.59  2.57  2.55  2.53  2.52
+neg    worst:  2.18  2.37  2.46  2.50  2.52  2.52  2.52
+neg    mean :  2.13  2.37  2.47  2.51  2.52  2.53  2.52
+sgn    worst:  2.50  2.77  2.89  2.95  2.97  2.98  3.00
+sgn    mean :  2.46  2.76  2.89  2.95  2.97  2.98  3.00

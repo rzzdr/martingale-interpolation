@@ -1,0 +1,25 @@
+Copyright (c) 2026 Rudr Pratap Singh. All rights reserved.
+
+This repository accompanies the manuscript "Sharp Approximation Rates for Fixed and Predictable
+Martingale Interpolation in Parametric Optimal Stopping" by Rudr Pratap Singh (the "Paper").
+
+1. Viewing. You may view and read the source code, data and logs in this repository.
+
+2. Verification of the Paper. Editors, referees and readers of the Paper may download and run the
+   code, unmodified, solely to reproduce or verify the results reported in the Paper.
+
+3. Everything else requires permission. Any other use, including copying, modifying, merging,
+   publishing, distributing, sublicensing, selling, incorporating into other software, or using the
+   code or data for other research or commercial purposes, requires the prior written permission of
+   the copyright holder. Requests: rudr.pratap.ug23@nsut.ac.in.
+
+4. No other rights. No licence or other right is granted by implication, estoppel or otherwise,
+   except as stated above. Rights that GitHub's Terms of Service give other GitHub users to view
+   and fork public repositories within GitHub are not extended beyond those Terms.
+
+5. Citation. If you refer to this code or its results, cite the Paper.
+
+THE SOFTWARE AND DATA ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
+ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR DATA OR THEIR USE.
